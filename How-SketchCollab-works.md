@@ -4,7 +4,6 @@ Let's use FAQs because I don't really know how to explain everything in one text
 
 _(If you asked something in the issues page, I'll add that question and the answer here)_
 
-**How can a project is marked as a SketchCollab project? If you used a local space (e.g. SharedPreferences) to store project IDs, what happened if one of the project is gone? What happened if the project is moved into another ID?**
 **How can SketchCollab know which project is a SketchCollab project (or project that has been uploaded to SketchCollab)?**
 
 So, at first glance, the solution would be to save project IDs into local space (e.g. SharedPreferences). This is a simple and straightforward idea, but the thing is, that the project IDs can change overtime and the project can be sent to other people making the user need to painstakingly change the reference to the project manually.
