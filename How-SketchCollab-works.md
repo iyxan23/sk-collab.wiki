@@ -5,8 +5,11 @@ Let's use FAQs because I don't really know how to explain everything in one text
 _(If you asked something in the issues page, I'll add that question and the answer here)_
 
 **How can a project is marked as a SketchCollab project? If you used a local space (e.g. SharedPreferences) to store project IDs, what happened if one of the project is gone? What happened if the project is moved into another ID?**
+**How can SketchCollab know which project is a SketchCollab project (or project that has been uploaded to SketchCollab)?**
 
-This is one of the problem with making SketchCollab, Project IDs can change overtime, making the user need to painstakingly change the reference to the project manually. But, SketchCollab's approach is different. This approach is resistant of ID change and project removal, So, SketchCollab stores it's project key and informations regarding about the project inside `mysc/list/{project_id}/project`, If the project ID is changed, these keys remain unchanged, when you send a SketchCollab project, these keys will still remain, (well except if you removed it :l).
+So, at first glance, the solution would be to save project IDs into local space (e.g. SharedPreferences). This is a simple and straightforward idea, but the thing is, that the project IDs can change overtime and the project can be sent to other people making the user need to painstakingly change the reference to the project manually.
+
+But, SketchCollab's approach is different. This approach is resistant of ID change and project removal, So, SketchCollab stores it's project key and informations regarding about the project inside `mysc/list/{project_id}/project`. If the project ID is changed, these keys remain unchanged, when you send a SketchCollab project, these keys will still remain, (well except if you removed it :l).
 
 Here is the [code snippet](https://github.com/Iyxan23/sk-collab/blob/main/app/src/main/java/com/iyxan23/sketch/collab/online/UploadActivity.java#L134-L147) applying that custom keys.
 
