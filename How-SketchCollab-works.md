@@ -19,3 +19,19 @@ Here are the keys (yes, you can check it out right now on your project):
  - `sk-collab-owner` - This key stores the author of the project itself, This is used so we can check the project is owned by who. Well, at first you might think that the user can just edit the author, yes, we know, But it's not going to be a big of a difference. The **real and trusted** author key is stored in the database. If they changed the author key to be their own UID, they still can't edit the project (create commits) as we checks if the key is the same as the project author in the database, not if the key is the same as the current user uid.
  - `sk-collab-latest-commit` - This key stores the latest commit ID the project has got / applied, This is used so we can know how updated the project is. Example, if a project is at commit number (not id) 3, and in the server it's at commit number 4. This project is outdated and will need to be synced with the server.
  - `sk-collab-project-visibility` - This key can only be "public" or "private", This key indicates if the project is well, private or public, Simple. "Why?" Well, we needed to know where the project is located, public projects are stored in the `/projects` collection, whilst private projects are stored on `userdata/{uid}/projects` collection, This key reduces our time to check at where this project is located. Note that this has nothing to do with the project's visibility itself, If the user manually changed it, nothing will happen (except that SketchCollab will fail to locate the project).
+
+**How did SketchCollab implement commiting?**
+
+Commiting is actually simple. For those who didn't know, commiting is basically submitting a patch to a repository / project.
+
+So, basically, we just made a subcollection of a project document named `commits`. Everytime you do a commit, A new document (with auto ID) will be added to this collection. These commits should be sorted by timestamp so when we clone a project, it will apply the patch into the right order.
+
+**How can SketchCollab generate a patch?**
+
+Using the [DiffMatchPatch](https://github.com/google/diff-match-patch) library.
+
+Here is a [code snippet](https://github.com/Iyxan23/sk-collab/blob/main/app/src/main/java/com/iyxan23/sketch/collab/models/SketchwareProjectChanges.java#L97-L101) of using it.
+
+**How did SketchCollab detect if a project is changed?**
+
+SketchCollab uses hash algorithm (sha512) to hash a project into a string with a fixed length. When something is changed in the project, the hash will change and that's how we detect the changes. The hash is compared with the latest commit of the project in the database.
