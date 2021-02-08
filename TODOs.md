@@ -11,16 +11,25 @@
    - [ ] The Favourite projects
    - [ ] Some design tweaks, The current design is pretty "boring"
    - [ ] Some tweaks on the Last Changes RecyclerView, probably will add more functionality to it
+   - [ ] UX Change: Use a viewpager so the user can freely scroll between features (probably commits, local projects, etc) that they want to see
  - [x] Upload Activity
  - [ ] Settings
  - [ ] Browse Activity
    - [ ] Search Project
    - [ ] Sort by Name, Id, Last updated, Recently added, Most popular, etc
  - [ ] View Online Project Activity
+   - [ ] Banner upload
+   - [ ] Markdown support for the description
    - [ ] Create starring system, where people can star a project like github
    - [ ] Create local changes integration, probably
  - [ ] The Version Control System
    - [x] Uploading
    - [ ] Cloning
    - [ ] Forking
+   - [ ] Issues
    - [ ] Pull Requests (probably change the name to make people understand it easily, Maybe "contribution submission"?)
+ - [ ] Profile
+   - [ ] Bio
+   - [ ] Profile Picture (probably not, we have limited storage because of firebase)
+   - [ ] Short Intro (a small space (<50 chars) where you can introduce yourself)
+ - [ ] Fancy animations
