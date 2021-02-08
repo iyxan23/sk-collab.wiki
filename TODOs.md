@@ -24,7 +24,8 @@
    - [ ] Create local changes integration, probably
  - [ ] The Version Control System
    - [x] Uploading
-   - [ ] Cloning
+   - [x] Cloning
+   - [ ] Branches
    - [ ] Forking
    - [ ] Issues
    - [ ] Pull Requests (probably change the name to make people understand it easily, Maybe "contribution submission"?)
