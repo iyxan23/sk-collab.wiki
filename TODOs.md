@@ -1,0 +1,26 @@
+## Just some TODOs for me to do
+
+ - [ ] Local Sketchware Project-related
+   - [x] Create an activity that lists every local sketchware project you have, and make it so that you can upload projects from there
+   - [ ] Create an activity that displays the Local Sketchware Project data, probably add a feature to remove the sk-collab reference over here
+     - [ ] Create an activity that displays the blocks, view maybe, or maybe make it so that the user can manage their local project
+ - [ ] Main Activity
+   - [ ] Rich searchbar, where you can search and execute commands like "upload MyAwesomeApp", "open TheBestProject", etc.
+     - [x] Basic funcionality (searching local sketchware projects)
+     - [ ] Actual working commands
+   - [ ] The Favourite projects
+   - [ ] Some design tweaks, The current design is pretty "boring"
+   - [ ] Some tweaks on the Last Changes RecyclerView, probably will add more functionality to it
+ - [x] Upload Activity
+ - [ ] Settings
+ - [ ] Browse Activity
+   - [ ] Search Project
+   - [ ] Sort by Name, Id, Last updated, Recently added, Most popular, etc
+ - [ ] View Online Project Activity
+   - [ ] Create starring system, where people can star a project like github
+   - [ ] Create local changes integration, probably
+ - [ ] The Version Control System
+   - [x] Uploading
+   - [ ] Cloning
+   - [ ] Forking
+   - [ ] Pull Requests (probably change the name to make people understand it easily, Maybe "contribution submission"?)
