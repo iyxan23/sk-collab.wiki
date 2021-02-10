@@ -6,12 +6,13 @@
      - [ ] Create an activity that displays the blocks, view maybe, or maybe make it so that the user can manage their local project
  - [ ] Main Activity
    - [ ] Rich searchbar, where you can search and execute commands like "upload MyAwesomeApp", "open TheBestProject", etc.
-     - [x] Basic funcionality (searching local sketchware projects)
+     - [x] Basic functionality (searching local sketchware projects)
      - [ ] Actual working commands
    - [ ] The Favourite projects
    - [ ] Some design tweaks, The current design is pretty "boring"
    - [ ] Some tweaks on the Last Changes RecyclerView, probably will add more functionality to it
-   - [ ] UX Change: Use a viewpager so the user can freely scroll between features (probably commits, local projects, etc) that they want to see
+   - [ ] IDEA: UX Change: Use a viewpager so the user can freely scroll between features (probably commits, local projects, etc) that they want to see
+   - [ ] Check if user is a member of a project, not just the author of the project
  - [x] Upload Activity
  - [ ] Settings
  - [ ] Browse Activity
@@ -37,3 +38,9 @@
  - [ ] Fancy animations
 
  - [ ] Cloud firestore rules
+
+## Things to test
+ - [ ] The SearchBar
+ - [ ] Members collaboration, will probably need other people to do it.
+ - [ ] UserPicker
+ - [ ] Pagination, (kinda tested, but it's behaving unexpectedly)
