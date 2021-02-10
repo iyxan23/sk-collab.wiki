@@ -22,6 +22,7 @@
    - [ ] Markdown support for the description
    - [ ] Create starring system, where people can star a project like github
    - [ ] Create local changes integration, probably
+   - [ ] Members editing from the edit / settings page of the project.
  - [ ] The Version Control System
    - [x] Uploading
    - [x] Cloning
