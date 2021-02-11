@@ -5,7 +5,7 @@
    - [ ] Create an activity that displays the Local Sketchware Project data, probably add a feature to remove the sk-collab reference over here
      - [ ] Create an activity that displays the blocks, view maybe, or maybe make it so that the user can manage their local project
  - [ ] Main Activity
-   - [ ] Rich searchbar, where you can search and execute commands like "upload MyAwesomeApp", "open TheBestProject", etc.
+   - [ ] Rich SearchBar, where you can search and execute commands like "upload MyAwesomeApp", "open TheBestProject", etc.
      - [x] Basic functionality (searching local sketchware projects)
      - [ ] Actual working commands
    - [ ] The Favourite projects
@@ -23,7 +23,7 @@
    - [ ] Markdown support for the description
    - [ ] Create starring system, where people can star a project like github
    - [ ] Create local changes integration, probably
-   - [ ] Members editing from the edit / settings page of the project.
+   - [x] Members editing from the edit / settings page of the project.
  - [ ] The Version Control System
    - [x] Uploading
    - [x] Cloning
@@ -40,7 +40,7 @@
  - [ ] Cloud firestore rules
 
 ## Things to test
- - [ ] The SearchBar
- - [ ] Members collaboration, will probably need other people to do it.
- - [ ] UserPicker
+ - [x] The SearchBar
+ - [ ] Members collaboration, will probably need other people to do it. (alpha version)
+ - [x] UserPicker
  - [ ] Pagination, (kinda tested, but it's behaving unexpectedly)
