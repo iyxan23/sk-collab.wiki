@@ -36,8 +36,8 @@
    - [ ] Profile Picture (probably not, we have limited storage because of firebase)
    - [ ] Short Intro (a small space (<50 chars) where you can introduce yourself)
  - [ ] Fancy animations
-
  - [ ] Cloud firestore rules
+ - [ ] Add resources support
 
 ## Things to test
  - [x] The SearchBar
