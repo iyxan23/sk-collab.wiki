@@ -1,6 +1,6 @@
 Alright it's time for you to try to build Sketch Collab on your own machine.
 
-If one of these steps are unclear, or you have some trouble in doing it, create a "question issue" in the issues page, I'm here to help!
+If one of these steps are unclear, or you have some trouble in doing it, create a discussion thread in the QnA section of Discussions, I'm here to help!
 
 Here are the steps to do it:
  - First of all, clone the repository by doing
