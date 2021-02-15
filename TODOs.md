@@ -12,7 +12,7 @@
    - [ ] Some design tweaks, The current design is pretty "boring"
    - [ ] Some tweaks on the Last Changes RecyclerView, probably will add more functionality to it
    - [ ] IDEA: UX Change: Use a viewpager so the user can freely scroll between features (probably commits, local projects, etc) that they want to see
-   - [ ] Check if user is a member of a project, not just the author of the project
+   - [x] Check if user is a member of a project, not just the author of the project
  - [x] Upload Activity
  - [ ] Settings
  - [ ] Browse Activity
@@ -43,4 +43,4 @@
  - [x] The SearchBar
  - [ ] Members collaboration, will probably need other people to do it. (alpha version)
  - [x] UserPicker
- - [ ] Pagination, (kinda tested, but it's behaving unexpectedly)
+ - [x] Pagination, (kinda tested, but it's behaving unexpectedly) (now it's working 100%)
